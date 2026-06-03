@@ -1,0 +1,6 @@
+{
+  "name": "Tomorrow's Mood Jukebox",
+  "description": "An interactive mood-based music player. Search your emotion or pick a preset vibe, spin vinyl on the retro turntable, and leave custom handwritten notes. Featuring curated tracks by grgr_playlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
